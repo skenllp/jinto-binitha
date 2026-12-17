@@ -1547,6 +1547,17 @@ body:not(.is-revealed) #site * {
   margin-top: 6px
 }
 
+#couple .kicker,
+#couple .sec-title,
+#couple .person-role,
+#couple .person-name,
+#couple .person-line,
+#couple .person-place,
+#couple .couple-heart__text {
+  color: #ffffff;
+  opacity: 1;
+}
+
 .couple-knot {
   display: flex;
   align-items: center;
